@@ -49,7 +49,7 @@ Bridge is an innovative and free app that seamlessly connects your Wear OS watch
 ### iOS Requirements
 - **iOS Version**: 15.0 or later
 - **Permissions**: Bluetooth, Health, Notifications, Contacts
-- **TestFlight**: Required for beta access
+- **App Store / TestFlight**: Available on the [App Store](https://apps.apple.com/app/id6744608555) (and [TestFlight](https://testflight.apple.com/join/cNQxMjAu) for beta testing)
 
 ### Wear OS Requirements
 - **Wear OS Version**: 4.0 or later
@@ -58,7 +58,7 @@ Bridge is an innovative and free app that seamlessly connects your Wear OS watch
 - **Permissions**: Bluetooth, Health, Notifications, Contacts, Activity Recognition
 
 ## 🚀 Installation
-Follow installation links from https://olabs.app
+Follow installation links at https://olabs.app/bridge or see the [Cross-Platform Installation Guide](docs/bridge_cross_platform.md).
 
 
 **Made with ❤️ by the Orienlabs Team**
