@@ -6,8 +6,8 @@
 
 ## Important downloads
 
-- Bridge APK: https://olabs.app/resources/bridge.apk
-- File Browser APK (recommended): https://olabs.app/resources/file-browser.apk
+- Bridge APK: https://github.com/orienlabs/bridge_app/releases
+- File Browser (optional, if you have Google Play access): install from the Google Play Store on your watch
 
 > Tip: Only install APKs from trusted sources.
 
@@ -33,11 +33,7 @@ Why? If you install the File Browser and grant it permission to install unknown 
 
 ### Steps
 
-1. Install the File Browser APK on your watch. After you pair the watch for wireless ADB you can install it from your computer with:
-
-```bash
-adb install -r -g file-browser.apk
-```
+1. Install **File Browser** from the Google Play Store on your watch (no ADB required).
 
 2. Ensure your phone and watch are connected to the same Wi‑Fi network. In File Browser on the watch start the web service — the app will show a QR code (and a URL).
 
